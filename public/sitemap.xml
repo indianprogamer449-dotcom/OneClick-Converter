@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://pdftools.pro/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://pdftools.pro/tools/pdf-to-jpg</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/pdf-to-png</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/pdf-to-word</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/pdf-to-excel</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/pdf-to-ppt</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/jpg-to-pdf</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/png-to-pdf</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/images-to-pdf</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/merge-pdf</loc><priority>0.9</priority></url>
+  <url><loc>https://pdftools.pro/tools/split-pdf</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/rotate-pdf</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/extract-pages</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/delete-pages</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/add-page-numbers</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/add-watermark</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/compress-pdf</loc><priority>0.9</priority></url>
+  <url><loc>https://pdftools.pro/tools/compress-images</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/protect-pdf</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/unlock-pdf</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/encrypt-pdf</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/ocr-pdf</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/esign-pdf</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/fill-pdf-form</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/scan-to-pdf</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/jpg-to-png</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/png-to-jpg</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/image-resize</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/image-compress</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/image-crop</loc><priority>0.7</priority></url>
+  <url><loc>https://pdftools.pro/tools/background-remover</loc><priority>0.8</priority></url>
+  <url><loc>https://pdftools.pro/tools/image-converter</loc><priority>0.8</priority></url>
+</urlset>

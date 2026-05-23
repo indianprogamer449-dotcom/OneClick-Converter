@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 99%;
+    --foreground: 220 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 15%;
+
+    --primary: 0 85% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 15% 95%;
+    --secondary-foreground: 220 20% 15%;
+
+    --muted: 220 15% 96%;
+    --muted-foreground: 220 10% 50%;
+
+    --accent: 25 95% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 90%;
+    --input: 220 15% 90%;
+    --ring: 0 85% 55%;
+
+    --radius: 0.75rem;
+
+    --tool-convert: 0 85% 55%;
+    --tool-edit: 220 80% 55%;
+    --tool-compress: 145 65% 42%;
+    --tool-security: 270 65% 55%;
+    --tool-advanced: 35 90% 50%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(0 85% 55%) 0%, hsl(25 95% 55%) 100%);
+    --gradient-hero-soft: linear-gradient(135deg, hsl(0 85% 55% / 0.08) 0%, hsl(25 95% 55% / 0.08) 100%);
+
+    --shadow-card: 0 1px 3px hsl(220 20% 15% / 0.06), 0 4px 12px hsl(220 20% 15% / 0.04);
+    --shadow-card-hover: 0 4px 12px hsl(220 20% 15% / 0.1), 0 8px 24px hsl(220 20% 15% / 0.06);
+    --shadow-hero: 0 8px 32px hsl(0 85% 55% / 0.2);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .tool-card-convert {
+    @apply border-l-4;
+    border-left-color: hsl(var(--tool-convert));
+  }
+  .tool-card-edit {
+    @apply border-l-4;
+    border-left-color: hsl(var(--tool-edit));
+  }
+  .tool-card-compress {
+    @apply border-l-4;
+    border-left-color: hsl(var(--tool-compress));
+  }
+  .tool-card-security {
+    @apply border-l-4;
+    border-left-color: hsl(var(--tool-security));
+  }
+  .tool-card-advanced {
+    @apply border-l-4;
+    border-left-color: hsl(var(--tool-advanced));
+  }
+
+  .icon-convert { color: hsl(var(--tool-convert)); }
+  .icon-edit { color: hsl(var(--tool-edit)); }
+  .icon-compress { color: hsl(var(--tool-compress)); }
+  .icon-security { color: hsl(var(--tool-security)); }
+  .icon-advanced { color: hsl(var(--tool-advanced)); }
+
+  .bg-convert { background-color: hsl(var(--tool-convert) / 0.1); }
+  .bg-edit { background-color: hsl(var(--tool-edit) / 0.1); }
+  .bg-compress { background-color: hsl(var(--tool-compress) / 0.1); }
+  .bg-security { background-color: hsl(var(--tool-security) / 0.1); }
+  .bg-advanced { background-color: hsl(var(--tool-advanced) / 0.1); }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .gradient-hero-soft {
+    background: var(--gradient-hero-soft);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+  .shadow-hero {
+    box-shadow: var(--shadow-hero);
+  }
+
+  .drop-zone {
+    @apply border-2 border-dashed rounded-xl transition-all duration-200;
+    border-color: hsl(var(--border));
+  }
+  .drop-zone-active {
+    border-color: hsl(var(--primary));
+    background-color: hsl(var(--primary) / 0.05);
+  }
+}
